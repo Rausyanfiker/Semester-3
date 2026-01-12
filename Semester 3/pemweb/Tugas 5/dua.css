@@ -1,0 +1,75 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    font: 16px arial;
+    background-color: khaki;
+}
+
+.container{
+    width: 800px;
+    margin: auto;
+    background-color: goldenrod;
+}
+
+.header{
+    padding: 10px;
+}
+
+.header ul li{
+    display: inline-block;
+    margin-top: 10px;
+}
+.header ul li a{
+    margin-right: 8px;
+    padding: 8px;
+    text-decoration: none;
+    color:palegoldenrod ;
+}
+
+.header ul li a:hover{
+    background-color: bisque;
+    color: burlywood;
+}
+
+.banner{
+    height: 500px;
+    background-image: url(a.PNG);
+    background-size: cover;
+    background-position: 50px;
+    border-top: 5px solid burlywood;
+}
+
+.konten{
+    width: 550px;
+    padding: 10px;
+}
+
+.nav{
+    width: 220px;
+    float: right;
+}
+
+.konten h2{
+    margin-bottom: 8px;
+}
+
+.konten .penulis{
+    margin-bottom: 8px;
+    font-size: 10px;
+}
+
+.konten p{
+    text-align: justify;
+}
+
+.footer{
+    height: 100px;
+    text-align: center;
+    background-color: bisque;
+    line-height: 50px;
+    color: white;
+    clear: both;
+}

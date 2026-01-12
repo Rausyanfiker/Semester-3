@@ -1,0 +1,20 @@
+div{
+    width: 100px;
+    height: 100px;
+}
+
+.satu{
+    background-color: pink;
+}
+
+.dua{
+    background-color: turquoise;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+
+}
+
+.tiga{
+    background-color: orange;
+}

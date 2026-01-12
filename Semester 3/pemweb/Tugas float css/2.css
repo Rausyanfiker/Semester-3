@@ -1,0 +1,96 @@
+body{
+	font: 15px arial;
+}
+
+.box{
+	width: 1100px;
+	margin: auto;
+	
+}
+
+.banner{
+	height: 350px;
+	background-image: url(unsri.jpeg);
+	background-size: cover;
+	border-top: 3px ;
+	border-bottom: 3px;
+}
+.taskbar{
+	padding: 10px;
+	background-color: cyan;
+}
+.taskbar ul li{
+	display: inline-block;
+	margin-top: 4px ;
+
+}
+.taskbar ul li a{
+	margin-left: 6px;
+	margin-right: 6px;
+	padding: 1px;
+	text-decoration: none;
+	color: white;
+}
+.taskbar ul li a:hover{
+	background-color: purple;
+}
+.content {
+	margin-top: 25px;
+	margin-right: 10px;
+	margin-left: 20px;
+	margin-bottom: 20px;
+	width: 300px;
+	height: 150px;
+	padding: 10px;
+	float: left;
+	border: 1px solid gray;
+	overflow: hidden;
+}
+.content p {
+	text-align: justify;
+}
+.content h3{
+	border-bottom: 1px solid black;
+	padding-bottom: 10px;
+}
+.nav{
+	margin-top: 25px;
+	margin-left: 10px;
+	margin-right: 20px;
+	margin-bottom: 20px;
+	width: 300px;
+	height: 150px;
+	padding: 10px;
+	float: left;
+	border: 1px solid gray;
+	overflow: hidden;
+}
+.nav p{
+	text-align: justify;
+}
+.nav h3{
+	border-bottom: 1px solid black;
+	padding-bottom: 10px;
+}
+.link{
+	width: 250px;
+	float: left;
+	margin-left: 10px;
+}
+.link h3{
+	border-bottom: 1px solid black;
+}
+.link h4 {
+	border-bottom: 1px dotted;
+}
+.link h4 a{
+	text-decoration: none;
+}
+.footer { 
+	margin-top: 10px;
+	height: 40px;
+	text-align: center;
+	background-color: cyan;
+	line-height: 40px;
+	clear: both;
+}
